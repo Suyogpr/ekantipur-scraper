@@ -1,0 +1,39 @@
+{
+  "entertainment_news": [
+    {
+      "title": "हलिउड वाक अफ फेममा ‘स्टार’ पाउने किड्जो पहिलो अफ्रिकी कलाकार",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/angliquekidjoimage-2182026065623-1000x0.jpg&w=701&h=0",
+      "category": "मनोरञ्जन",
+      "author": "बीबीसी"
+    },
+    {
+      "title": "‘खराब फिल्म’ को ट्रेन्डिंग चिनिया फिल्म ‘न्यु लाई’ भयो बरदान, फ्लपबाट कसरी बन्यो ब्लकबस्टर्स ?",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/niulaimovie-2082026114345-1000x0.jpg&w=701&h=0",
+      "category": "मनोरञ्जन",
+      "author": "सुशील पौडेल"
+    },
+    {
+      "title": "एमटीभी अवार्ड्स मनोनयन: म्याडोना ११ विधामा अघि-अघि, टेलर स्विफ्ट पछि-पछि",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/ap26229587580542-2082026082728-1000x0.jpg&w=701&h=0",
+      "category": "मनोरञ्जन",
+      "author": "रोयटर्स"
+    },
+    {
+      "title": "भूकम्पले क्षतिग्रस्त कोलोम्बियामा शाकिराको आकस्मिक भ्रमण, १० विद्यालय पुनःनिर्माण गर्ने प्रतिबद्धता",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/250322-isima-l01-muse-sb-d0292-rvb-683f6a747f86f-1882026073745-1000x0.jpg&w=701&h=0",
+      "category": "मनोरञ्जन",
+      "author": "एजेन्सी"
+    },
+    {
+      "title": "‘स्पाइडर–म्यानः ब्रान्ड न्यु डे’ ले कमायो २ अर्ब डलर",
+      "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2026/third-party/spidermanbrandnewday8-3172026125602-1000x0.jpg&w=701&h=0",
+      "category": "मनोरञ्जन",
+      "author": "एजेन्सी"
+    }
+  ],
+  "cartoon_of_the_day": {
+    "title": "ग़ज़ब छ बा",
+    "image_url": "https://assets-cdn-api.ekantipur.com/thumb.php?src=https://assets-cdn.ekantipur.com/uploads/source/news/kantipur/2022/third-party/77552381810355754927006267333597101792517787npng-1782026081817-1000x0.jpg&w=601&h=0",
+    "author": null
+  }
+}
